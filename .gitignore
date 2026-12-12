@@ -32,3 +32,5 @@ skills-lock.json
 .partners-pending/
 
 __pycache__/
+claude-ai-upload/**/*.zip
+claude-ai-upload/manifest.json
